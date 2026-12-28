@@ -15,7 +15,7 @@ def _json(objet):
 @tool
 def consulter_contrat(config: RunnableConfig) -> str:
     """Lit le contrat de l'assuré : formule, garanties souscrites, franchises et plafonds.
-    À utiliser pour « ma formule », « ma franchise », « mes garanties ».
+    Sans argument : le client est déjà identifié. À appeler directement pour « ma formule », « ma franchise », « mes garanties ».
     Ne donne PAS le texte des clauses ni les exclusions : utiliser rechercher_clauses."""
     c = donnees.contrat(config["configurable"].get("client_id"))
     return _json(c or {"erreur": "Client inconnu."})

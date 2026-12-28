@@ -1,8 +1,96 @@
 {
-  "C001": {"nom": "Client A", "formule": "CONFORT", "garanties": {
-    "BRIS-GLACE-01": {"franchise": 100, "plafond": 1500},
-    "BRIS-GLACE-02": {"franchise": 80, "plafond": 800},
-    "VOL-01": {"franchise": 500, "plafond": 30000}}},
-  "C002": {"nom": "Client B", "formule": "ESSENTIELLE", "garanties": {
-    "BRIS-GLACE-01": {"franchise": 150, "plafond": 1000}}}
+  "C001": {
+    "nom": "Client A",
+    "formule": "CONFORT",
+    "garanties": {
+      "BRIS-GLACE-01": {
+        "franchise": 100,
+        "plafond": 1500
+      },
+      "BRIS-GLACE-02": {
+        "franchise": 80,
+        "plafond": 800
+      },
+      "VOL-01": {
+        "franchise": 500,
+        "plafond": 30000
+      },
+      "INCENDIE-01": {
+        "franchise": 200,
+        "plafond": 25000
+      },
+      "RC-01": {
+        "franchise": 0,
+        "plafond": 100000
+      },
+      "CATNAT-01": {
+        "franchise": 300,
+        "plafond": 15000
+      },
+      "ASSIST-01": {
+        "franchise": 0,
+        "plafond": 400
+      },
+      "COLLISION-01": {
+        "franchise": 400,
+        "plafond": 20000
+      }
+    }
+  },
+  "C002": {
+    "nom": "Client B",
+    "formule": "ESSENTIELLE",
+    "garanties": {
+      "BRIS-GLACE-01": {
+        "franchise": 150,
+        "plafond": 1000
+      },
+      "INCENDIE-01": {
+        "franchise": 300,
+        "plafond": 15000
+      },
+      "RC-01": {
+        "franchise": 0,
+        "plafond": 100000
+      }
+    }
+  },
+  "C003": {
+    "nom": "Client C",
+    "formule": "PREMIUM",
+    "garanties": {
+      "BRIS-GLACE-01": {
+        "franchise": 50,
+        "plafond": 2000
+      },
+      "BRIS-GLACE-02": {
+        "franchise": 50,
+        "plafond": 1200
+      },
+      "BRIS-GLACE-03": {
+        "franchise": 60,
+        "plafond": 900
+      },
+      "VOL-01": {
+        "franchise": 300,
+        "plafond": 50000
+      },
+      "VOL-02": {
+        "franchise": 100,
+        "plafond": 1500
+      },
+      "DEGAT-EAUX-01": {
+        "franchise": 150,
+        "plafond": 5000
+      },
+      "COLLISION-02": {
+        "franchise": 250,
+        "plafond": 40000
+      },
+      "RC-01": {
+        "franchise": 0,
+        "plafond": 200000
+      }
+    }
+  }
 }

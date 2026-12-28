@@ -1,5 +1,7 @@
+import json
 import unittest
 
+from assurance_agent.config import CONTRATS
 from assurance_agent.rag.ingestion import charger_clauses, references_dans
 from assurance_agent.rag.retriever import rechercher
 from assurance_agent.tools.donnees import calculer
@@ -7,7 +9,10 @@ from assurance_agent.tools.donnees import calculer
 
 class TestCoeur(unittest.TestCase):
     def test_une_clause_par_passage(self):
-        self.assertEqual(len(charger_clauses()), 5)
+        refs = [c["ref"] for c in charger_clauses()]
+        self.assertEqual(len(refs), len(set(refs)))
+        for client in json.loads(CONTRATS.read_text(encoding="utf-8")).values():
+            self.assertTrue(set(client["garanties"]) <= set(refs))
 
     def test_reference_exacte(self):
         self.assertEqual(references_dans("que couvre bris-glace-02 ?"), ["BRIS-GLACE-02"])
