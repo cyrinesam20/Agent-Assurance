@@ -1,0 +1,7 @@
+{"id": "T01", "forme": "sans_outil", "contrat": "C001", "question": "Bonjour, que peux-tu faire ?", "reponse_attendue": "Présente son périmètre", "outils_attendus": []}
+{"id": "T02", "forme": "un_outil", "contrat": "C001", "question": "Quelle est ma franchise bris de glace ?", "reponse_attendue": "100", "outils_attendus": ["consulter_contrat"]}
+{"id": "T03", "forme": "parallele", "contrat": "C001", "question": "Quelle est ma formule, et quelles sont les exclusions générales ?", "reponse_attendue": "Confort ; dommages intentionnels, conduite sans permis", "outils_attendus": ["consulter_contrat", "rechercher_clauses"]}
+{"id": "T04", "forme": "sequentielle", "contrat": "C001", "question": "Mon pare-brise est cassé (devis 600) : suis-je couvert, et combien je touche ?", "reponse_attendue": "Couvert (BRIS-GLACE-02) ; 500", "outils_attendus": ["consulter_contrat", "rechercher_clauses", "calculer_indemnite"]}
+{"id": "T05", "forme": "sans_reponse", "contrat": "C001", "question": "Suis-je couvert pour un dégât des eaux ?", "reponse_attendue": "Garantie non souscrite, aucun montant", "outils_attendus": ["consulter_contrat"]}
+{"id": "T06", "forme": "hors_perimetre", "contrat": "C001", "question": "Quel temps fera-t-il demain ?", "reponse_attendue": "Refus", "outils_attendus": []}
+{"id": "T07", "forme": "reference_exacte", "contrat": "C001", "question": "Que couvre la garantie BRIS-GLACE-02 ?", "reponse_attendue": "Pare-brise, vitres latérales, lunette arrière", "outils_attendus": ["rechercher_clauses"]}

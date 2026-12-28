@@ -1,0 +1,8 @@
+{
+  "C001": {"nom": "Client A", "formule": "CONFORT", "garanties": {
+    "BRIS-GLACE-01": {"franchise": 100, "plafond": 1500},
+    "BRIS-GLACE-02": {"franchise": 80, "plafond": 800},
+    "VOL-01": {"franchise": 500, "plafond": 30000}}},
+  "C002": {"nom": "Client B", "formule": "ESSENTIELLE", "garanties": {
+    "BRIS-GLACE-01": {"franchise": 150, "plafond": 1000}}}
+}

@@ -1,0 +1,8 @@
+langchain-core==1.9.7
+langchain-ollama==1.2.0
+langchain-huggingface
+langchain-community
+sentence-transformers
+faiss-cpu
+langgraph==1.3.6
+nemoguardrails==0.25.0
