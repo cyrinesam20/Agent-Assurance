@@ -1,6 +1,6 @@
 # Agent documentaire métier : assurance « Suis-je couvert ? »
 
-Projet NLP, 3e année cycle ingénieur. Binôme : **Cyrine** et **Syrine**.
+Projet NLP, 3e année cycle ingénieur. Binôme : **Cyrine Sammouda** et **Syrine Trabelsi**.
 
 ## Objectif
 Un agent conversationnel qui répond à un assuré à partir des conditions du contrat, des données
